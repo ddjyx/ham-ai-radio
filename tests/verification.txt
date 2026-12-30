@@ -1,0 +1,19 @@
+PE AMD64 f5151ec846372417183486d5179044e45977b6344f6f659ddc661f0d00ceb527
+离线自检  /  不连接真实设备
+PASS FT8 PCM → WSJT-X CQ K1ABC FN42 1500 Hz
+PASS FT4 PCM → WSJT-X CQ K1ABC FN42 1500 Hz
+PASS CTY 7516 前缀
+PASS Hamlib Dummy | 14.074 MHz · PKTUSB · 5 W · PTT 0 → 1 → 0
+PASS 本地自检完成。真实声卡、CAT 机型和在线模型未测试。
+FT4 PASS  主叫及应答流程通过 · 已核对 2 条模拟 ADIF，真实日志未变
+FT8 PASS  主叫及应答流程通过 · 已核对 2 条模拟 ADIF，真实日志未变
+JT4 1452  -7 -0.1 1501 $* CQ K1ABC FN42          f
+JT9 1452 -12 -0.2 1500 @  CQ K1ABC FN42
+JT65 1452  -7  0.0 1500 #  CQ K1ABC FN42
+MSK144 145204  -1  1.2 1500 &  CQ K1ABC FN42
+Q65 1452 -10  0.1 1500 :  K1ABC W9XYZ EN37                      q3
+FST4 1452 -10  0.0 1500 `  K1ABC W9XYZ EN37
+FST4W 1452 -10 -0.0 1500 `  K1ABC FN42 30
+WSPR 1452  -4 -0.0  14.097100  0  K1ABC FN42 33
+PASS FT8 noisy reference 145208 -10  0.0 1500 ~  CQ K1ABC FN42                           
+PASS no live log written

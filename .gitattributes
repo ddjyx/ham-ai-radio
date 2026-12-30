@@ -1,0 +1,9 @@
+* text=auto
+*.go text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.cmd text eol=crlf
+*.zip binary
+*.gz binary
+*.wav binary
+src/matrix.txt -text

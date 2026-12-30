@@ -1,0 +1,32 @@
+# Local station data and credentials
+station*.json
+.env*
+*.key
+*.pem
+*.pfx
+*.adi
+*.adif
+*.log
+*.c2
+*.wav
+!tests/*.wav
+!tests/samples/*.wav
+STOP
+.rx-*/
+.sim-*/
+.writing-*
+engine-*/
+
+# Build and editor output
+*.exe
+*.dll
+*.test
+*.out
+*.zip
+!src/engine.zip
+__pycache__/
+.idea/
+.vscode/
+dist/
+bin/
+Thumbs.db
